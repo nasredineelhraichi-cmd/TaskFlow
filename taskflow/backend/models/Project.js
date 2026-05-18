@@ -13,7 +13,7 @@ const projectSchema = new mongoose.Schema(
     owner: { type: mongoose.Schema.Types.ObjectId, ref: "User", required: true },
     members: [{ type: mongoose.Schema.Types.ObjectId, ref: "User" }],
   },
-  { timestamps: true }
+      { timestamps: true }
 );
 
 // Cascade delete tasks when project is deleted
