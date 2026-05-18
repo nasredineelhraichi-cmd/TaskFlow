@@ -109,7 +109,7 @@ router.delete("/:id", auth, async (req, res) => {
   }
 });
 
-// POST /api/projects/:id/members — invite by email
+// POST /api/projects/:id/members — invite by emai
 router.post("/:id/members", auth, async (req, res) => {
   try {
     const project = await Project.findById(req.params.id);
